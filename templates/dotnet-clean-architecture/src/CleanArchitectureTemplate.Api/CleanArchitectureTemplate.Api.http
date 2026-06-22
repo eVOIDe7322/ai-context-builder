@@ -1,0 +1,28 @@
+@host = http://localhost:8080
+
+GET {{host}}/health
+
+###
+
+GET {{host}}/api/ocorrencias?page=1&pageSize=20&status=Aberta&search=exemplo
+
+###
+
+GET {{host}}/api/ocorrencias/1/comentarios?page=1&pageSize=10
+
+###
+
+GET {{host}}/api/ocorrencias/1/comentarios/slice?pageSize=10
+
+###
+
+GET {{host}}/api/ocorrencias/relatorios/resumo-status
+
+###
+
+POST {{host}}/api/ocorrencias
+Content-Type: application/json
+
+{
+  "titulo": "Nova ocorrência"
+}

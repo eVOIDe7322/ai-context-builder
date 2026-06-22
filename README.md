@@ -16,6 +16,22 @@ O projeto cria um `AGENTS.md` na raiz e documentos especializados em `.agents/`.
 
 O conteúdo é deliberadamente neutro. Depois da geração, cada repositório deve adaptar os arquivos à sua estrutura, aos seus comandos e às suas convenções reais.
 
+## Template .NET Clean Architecture
+
+O repositório também inclui
+[`templates/dotnet-clean-architecture`](templates/dotnet-clean-architecture),
+um template nativo do `dotnet new` com Clean Architecture, CQRS simples, EF
+Core, Dapper, paginação, testes, Docker e CI.
+
+```bash
+cd templates/dotnet-clean-architecture
+dotnet new install .
+dotnet new clean-cqrs-api -n MinhaEmpresa.MinhaApi
+```
+
+Use o `dotnet new` para esse template, pois ele substitui corretamente nomes de
+solução, projetos e namespaces.
+
 ## Por que usar contexto modular
 
 Um único documento grande tende a misturar regras que não se aplicam a todas as tarefas. A estrutura modular permite:

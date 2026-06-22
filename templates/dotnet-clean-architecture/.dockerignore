@@ -1,0 +1,11 @@
+**/bin
+**/obj
+.git
+.github
+.idea
+.vs
+.vscode
+TestResults
+tests
+README.md
+docs
